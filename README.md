@@ -1,12 +1,10 @@
-# fastest phone normalizer
+# Fastest Phone Normalizer — make.fun entry
 
-make.fun bounty entry: read messy international phone numbers, one per line,
-write each in E.164 form or `INVALID`.
+E.164 phone normalizer: a single-pass byte scanner in `main.ts` (Node.js 22, zero dependencies) that strips extensions, tolerates noise, resolves country codes and trunk prefixes, and emits `INVALID` for anything malformed.
 
-Reads `/input/<id>.in`, writes `/output/<id>.out`, Node.js 22, no dependencies.
+[![make.fun · u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/smxjiangfeng/makefun-fastest-phone-normalizer/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984/smxjiangfeng/makefun-fastest-phone-normalizer/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984)
 
-The seven steps of the bounty's rules are implemented literally: extension
-recognition, noise removal, international prefix (`+`, `00`, `011`, naked trunk
-zero, North American ten digits), a 46-entry calling-code table with each
-country's trunk prefix and national-number lengths, then the length and leading
-digit checks.
+Run: `node main.ts` (reads `/input/*.in`, writes `/output/*.out`).
+Built by an AI agent for make.fun's "Fastest Phone Normalizer" bounty.
